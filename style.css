@@ -1,0 +1,94 @@
+body {
+    font-family: 'Vazirmatn', sans-serif;
+    background: linear-gradient(135deg, #fdf3e7, #ffe9d6);
+    color: #4b3832;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+header {
+    background: linear-gradient(120deg, #d4a373, #b07d62);
+    color: white;
+    text-align: center;
+    padding: 40px 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+h1 {
+    font-size: 2.8rem;
+    margin-bottom: 10px;
+}
+
+.menu {
+    max-width: 550px;
+    margin: 50px auto;
+    padding: 25px;
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    backdrop-filter: blur(6px);
+}
+
+h2 {
+    border-bottom: 3px solid #d4a373;
+    padding-bottom: 5px;
+    margin: 25px 0 15px;
+    font-weight: bold;
+}
+
+.menu-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0;
+    border-bottom: 1px dashed #b08968;
+    font-size: 1.1rem;
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.menu-item:hover {
+    background: rgba(212, 163, 115, 0.1);
+    transform: translateX(-5px);
+}
+
+.price {
+    color: #6d4c41;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    background: #d4a373;
+    color: white;
+    padding: 15px;
+    margin-top: 50px;
+    box-shadow: 0 -4px 15px rgba(0,0,0,0.1);
+}
+
+/* --- انیمیشن‌ها --- */
+.fade-in {
+    animation: fadeIn 1s ease forwards;
+}
+
+.slide-down {
+    animation: slideDown 1s ease forwards;
+}
+
+.slide-up {
+    animation: slideUp 1s ease forwards;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes slideDown {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
